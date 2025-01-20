@@ -1,0 +1,55 @@
+# Regular Commands
+Command | Note
+| - | -
+`sm_bwr`<br>`sm_joinblu`<br>`sm_joinblue` | Attempt change to team Blue.
+`sm_joinred` | Change to team Red.
+`sm_viewnextrobot`<br>`sm_nextrobot` | Displays the next robot menu.
+`sm_robotmenu`<br>`sm_rm`<br>`sm_nextrobotmenu` | Displays a menu to change the next robot template you will use.
+`sm_newrobot`<br>`sm_nr` | Force a reselection of the next robot.
+`sm_robotspawn`<br>`sm_rs` | Attempt to spawn as the next robot now.
+`sm_newspawnpoint`<br>`sm_newspawnarea`<br>`sm_newspawn`<br>`sm_ns` | Teleports you to a new spawn point, if possible.
+
+# Admin Commands
+Command | Note
+| - | -
+`sm_bwr3_berobot` | Turn the target robot player(s) into a specified template by type and ID.
+`sm_bwr3_robots` | List all currently parsed robots under a specified type into console.
+`sm_bwr3_setcooldown` | Set the ban time of playing as a robot to this specified amount.
+`sm_bwr3_viewcooldowns` | View the currently stored ban time data.
+`sm_bwr3_debug_waveicons` | List all currently stored wave icons read from the wavebar.
+`sm_bwr3_debug_sentrybuster` | Show Sentry Buster spawning eligibility.
+`sm_bwr3_debug_wavedata` | Show internal data about the current wave.
+
+# Console Variables
+Command | Default Value | Note
+| - | :-: | -
+`sm_bwr3_robot_spawn_time_min` | 12 | Minimum respawn time for robot players.
+`sm_bwr3_robot_spawn_time_max` | 12 | Maximum respawn time for robot players.
+`sm_bwr3_bomb_upgrade_mode` | 2 | Bomb upgrade mode.<br>0 = disabled<br>1 = manual<br>2 = automatic
+`sm_bwr3_cosmetic_mode` | 0 | Robot cosmetic mode.<br>0 = no cosmetics<br>1 = always allow cosmetics
+`sm_bwr3_max_invaders` | 4 | Maximum amount of robot players allowed.
+`sm_bwr3_min_players_for_giants` | 6 | Required amount of Red players to be eligible to spawn as giant robots.
+`sm_bwr3_allow_movement` | 1 | Allow robot players to move between rounds.
+`sm_bwr3_allow_readystate` | 0 | Allow robot players to change their ready state.
+`sm_bwr3_allow_drop_item` | 0 | How robot players can drop the flag.<br>-1 = Cannot drop at all<br>0 = Cannot drop after bomb stage 2<br>1 = Can always drop regardless
+`sm_bwr3_allow_buyback` | 0 | Allow robot players to buyback into the game.
+`sm_bwr3_use_wave_robots` | 0 | Only spawn robot players as a robot similar to ones used in the current wave.
+`sm_bwr3_edit_wavebar` | 1 | Modify the wavebar based on the robot players.
+`sm_bwr3_drop_credits` | 1 | How robot players drop credits.<br>0 = don't drop credits<br>1 = drop credits akin to mission bots<br>2 = drop distributed credits
+`sm_bwr3_robots_cooldown_base` | 60.0 | Base time (in seconds) to use for ban time calculation.
+`sm_bwr3_flag_max_hold_time` | 30.0 | Maximum time (in seconds) a robot player can hold the flag in spawn before action is taken.
+`sm_bwr3_robot_template_file` | robot_standard.cfg | Standard robot template file.
+`sm_bwr3_robot_giant_template_file` | robot_giant.cfg | Giant robot template file.
+`sm_bwr3_robot_gatebot_template_file` | robot_gatebot.cfg | Gatebot robot template file.
+`sm_bwr3_robot_gatebot_giant_template_file` | robot_gatebot_giant.cfg | Gatebot giant robot template file.
+`sm_bwr3_robot_sentrybuster_template_file` | robot_sentrybuster.cfg | Sentry Buster robot template file.
+`sm_bwr3_robot_boss_template_file` | robot_boss.cfg | Boss robot template file.
+`sm_bwr3_robot_giant_chance` | 10 | Chance that the robot player can spawn as a giant robot.
+`sm_bwr3_robot_boss_chance` | 1 | Chance that the robot player can spawn as a boss robot.
+`sm_bwr3_robot_gatebot_chance` | 25 | Chance that the robot player can spawn as a gatebot robot.
+`sm_bwr3_robot_menu_allowed` | 0 | Allow robot players to use the robot menu.
+`sm_bwr3_robot_menu_cooldown` | 30.0 | Base cooldown before the robot player can use the robot menu again after selecting a standard robot template. Set to -1 to disable the cooldown entirely.
+`sm_bwr3_robot_menu_giant_cooldown` | 60.0 | Base cooldown before the robot player can use the robot menu again after selecting a giant robot template. Set to -1 to disable the cooldown entirely.
+`sm_bwr3_engineer_teleport_method` | 0 | How robot engineer is allowed to teleport.<br>0 = default teleporting<br>1 = display menu with options
+`sm_bwr3_spy_teleport_method` | 0 | How robot spy is allowed to teleport.<br>0 = default teleporting<br>1 = display menu with options
+`sm_bwr3_robot_custom_viewmodels` | 0 | Robot players use custom viewmodels. Changing this to a valid setting will precache its models and add all its assets to the downloads table.
