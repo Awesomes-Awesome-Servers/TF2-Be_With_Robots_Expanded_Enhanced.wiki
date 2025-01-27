@@ -33,7 +33,7 @@ Command | Default Value | Note
 `sm_bwr3_allow_readystate` | 0 | Allow robot players to change their ready state.
 `sm_bwr3_allow_drop_item` | 0 | How robot players can drop the flag.<br>-1 = Cannot drop at all<br>0 = Cannot drop after bomb stage 2<br>1 = Can always drop regardless
 `sm_bwr3_allow_buyback` | 0 | Allow robot players to buyback into the game.
-`sm_bwr3_player_robot_template_mode` | 0 | Mode for robot templates.<br>0 = Default<br>1 = Use templates based on the current mvm mission wave
+`sm_bwr3_player_robot_template_mode` | 0 | How robot templates are used for robot players.<br>0 = Default<br>1 = Use templates based on the current MvM mission wave
 `sm_bwr3_edit_wavebar` | 1 | Modify the wavebar based on the robot players.
 `sm_bwr3_drop_credits` | 1 | How robot players drop credits.<br>0 = Don't drop credits<br>1 = Drop credits akin to mission bots<br>2 = Drop distributed credits
 `sm_bwr3_robots_cooldown_base` | 60.0 | Base time (in seconds) to use for ban time calculation.
