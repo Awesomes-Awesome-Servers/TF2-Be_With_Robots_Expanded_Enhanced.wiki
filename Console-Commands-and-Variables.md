@@ -25,17 +25,17 @@ Command | Default Value | Note
 | - | :-: | -
 `sm_bwr3_robot_spawn_time_min` | 12 | Minimum respawn time for robot players.
 `sm_bwr3_robot_spawn_time_max` | 12 | Maximum respawn time for robot players.
-`sm_bwr3_bomb_upgrade_mode` | 2 | Bomb upgrade mode.<br>0 = disabled<br>1 = manual<br>2 = automatic
-`sm_bwr3_cosmetic_mode` | 0 | Robot cosmetic mode.<br>0 = no cosmetics<br>1 = always allow cosmetics
+`sm_bwr3_bomb_upgrade_mode` | 2 | Bomb upgrade mode.<br>0 = Disabled<br>1 = Manual<br>2 = Automatic
+`sm_bwr3_cosmetic_mode` | 0 | Robot cosmetic mode.<br>0 = No cosmetics<br>1 = Always allow cosmetics
 `sm_bwr3_max_invaders` | 4 | Maximum amount of robot players allowed.
 `sm_bwr3_min_players_for_giants` | 6 | Required amount of Red players to be eligible to spawn as giant robots.
 `sm_bwr3_allow_movement` | 1 | Allow robot players to move between rounds.
 `sm_bwr3_allow_readystate` | 0 | Allow robot players to change their ready state.
 `sm_bwr3_allow_drop_item` | 0 | How robot players can drop the flag.<br>-1 = Cannot drop at all<br>0 = Cannot drop after bomb stage 2<br>1 = Can always drop regardless
 `sm_bwr3_allow_buyback` | 0 | Allow robot players to buyback into the game.
-`sm_bwr3_use_wave_robots` | 0 | Only spawn robot players as a robot similar to ones used in the current wave.
+`sm_bwr3_player_robot_template_mode` | 0 | Mode for robot templates.<br>0 = Default<br>1 = Use templates based on the current mvm mission wave
 `sm_bwr3_edit_wavebar` | 1 | Modify the wavebar based on the robot players.
-`sm_bwr3_drop_credits` | 1 | How robot players drop credits.<br>0 = don't drop credits<br>1 = drop credits akin to mission bots<br>2 = drop distributed credits
+`sm_bwr3_drop_credits` | 1 | How robot players drop credits.<br>0 = Don't drop credits<br>1 = Drop credits akin to mission bots<br>2 = Drop distributed credits
 `sm_bwr3_robots_cooldown_base` | 60.0 | Base time (in seconds) to use for ban time calculation.
 `sm_bwr3_flag_max_hold_time` | 30.0 | Maximum time (in seconds) a robot player can hold the flag in spawn before action is taken.
 `sm_bwr3_robot_template_file` | robot_standard.cfg | Standard robot template file.
@@ -50,6 +50,6 @@ Command | Default Value | Note
 `sm_bwr3_robot_menu_allowed` | 0 | Allow robot players to use the robot menu.
 `sm_bwr3_robot_menu_cooldown` | 30.0 | Base cooldown before the robot player can use the robot menu again after selecting a standard robot template. Set to -1 to disable the cooldown entirely.
 `sm_bwr3_robot_menu_giant_cooldown` | 60.0 | Base cooldown before the robot player can use the robot menu again after selecting a giant robot template. Set to -1 to disable the cooldown entirely.
-`sm_bwr3_engineer_teleport_method` | 0 | How robot engineer is allowed to teleport.<br>0 = default teleporting<br>1 = display menu with options
-`sm_bwr3_spy_teleport_method` | 0 | How robot spy is allowed to teleport.<br>0 = default teleporting<br>1 = display menu with options
+`sm_bwr3_engineer_teleport_method` | 0 | How robot engineer is allowed to teleport.<br>0 = Default teleporting<br>1 = Display menu with options
+`sm_bwr3_spy_teleport_method` | 0 | How robot spy is allowed to teleport.<br>0 = Default teleporting<br>1 = Display menu with options
 `sm_bwr3_robot_custom_viewmodels` | 0 | Robot players use custom viewmodels. Changing this to a valid setting will precache its models and add all its assets to the downloads table.
