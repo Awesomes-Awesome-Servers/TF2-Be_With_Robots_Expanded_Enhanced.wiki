@@ -52,4 +52,5 @@ Command | Default Value | Note
 `sm_bwr3_robot_menu_giant_cooldown` | 60.0 | Base cooldown before the robot player can use the robot menu again after selecting a giant robot template. Set to -1 to disable the cooldown entirely.
 `sm_bwr3_engineer_teleport_method` | 0 | How robot engineer is allowed to teleport.<br>0 = Default teleporting<br>1 = Display menu with options
 `sm_bwr3_spy_teleport_method` | 0 | How robot spy is allowed to teleport.<br>0 = Default teleporting<br>1 = Display menu with options
+`sm_bwr3_robot_teleporter_mode` | 1 | How robot teleporters function.<br>0 = Use most recently used<br>1 = Use random teleporter (akin to the game's actual populator spawning)
 `sm_bwr3_robot_custom_viewmodels` | 0 | Robot players use custom viewmodels. Changing this to a valid setting will precache its models and add all its assets to the downloads table.
