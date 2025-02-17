@@ -1,3 +1,4 @@
+All commands can be used with `!` replacing `sm_` in chat.
 # Regular Commands
 Command | Note
 | - | -
@@ -17,6 +18,7 @@ Command | Note
 `sm_bwr3_setcooldown` | Set the ban time of playing as a robot to this specified amount.
 `sm_bwr3_viewcooldowns` | View the currently stored ban time data.
 `sm_bwr3_debug_waveicons` | List all currently stored wave icons read from the wavebar.
+`sm_bwr3_debug_playerstats` | Output the tracked statistics of a specified player.
 `sm_bwr3_debug_sentrybuster` | Show Sentry Buster spawning eligibility.
 `sm_bwr3_debug_wavedata` | Show internal data about the current wave.
 
@@ -36,7 +38,7 @@ Command | Default Value | Note
 `sm_bwr3_player_robot_template_mode` | 0 | How robot templates are used for robot players.<br>0 = Default<br>1 = Use templates based on the current MvM mission wave
 `sm_bwr3_edit_wavebar` | 1 | Modify the wavebar based on the robot players.
 `sm_bwr3_drop_credits` | 1 | How robot players drop credits.<br>0 = Don't drop credits<br>1 = Drop credits akin to mission bots<br>2 = Drop distributed credits
-`sm_bwr3_robots_cooldown_base` | 60.0 | Base time (in seconds) to use for ban time calculation.
+`sm_bwr3_invader_cooldown_mode` | 2 | The mode the cooldown system uses.<br>0 = Disabled<br>1 = Standard<br>2 = Dynamic Peformance
 `sm_bwr3_flag_max_hold_time` | 30.0 | Maximum time (in seconds) a robot player can hold the flag in spawn before action is taken.
 `sm_bwr3_robot_template_file` | robot_standard.cfg | Standard robot template file.
 `sm_bwr3_robot_giant_template_file` | robot_giant.cfg | Giant robot template file.
@@ -52,5 +54,5 @@ Command | Default Value | Note
 `sm_bwr3_robot_menu_giant_cooldown` | 60.0 | Base cooldown before the robot player can use the robot menu again after selecting a giant robot template. Set to -1 to disable the cooldown entirely.
 `sm_bwr3_engineer_teleport_method` | 0 | How robot engineer is allowed to teleport.<br>0 = Default teleporting<br>1 = Display menu with options
 `sm_bwr3_spy_teleport_method` | 0 | How robot spy is allowed to teleport.<br>0 = Default teleporting<br>1 = Display menu with options
-`sm_bwr3_robot_teleporter_mode` | 1 | How robot teleporters function.<br>0 = Use most recently used<br>1 = Use random teleporter (akin to the game's actual populator spawning)
+`sm_bwr3_robot_teleporter_mode` | 1 | How robot teleporters function.<br>0 = Use most recently used<br>1 = Use random teleporter (akin to the game's actual populator spawning)<br>2 = Use teleporter closest to random flag<br>3 = Use teleporter closest to flag closest to capture zone
 `sm_bwr3_robot_custom_viewmodels` | 0 | Robot players use custom viewmodels. Changing this to a valid setting will precache its models and add all its assets to the downloads table.
