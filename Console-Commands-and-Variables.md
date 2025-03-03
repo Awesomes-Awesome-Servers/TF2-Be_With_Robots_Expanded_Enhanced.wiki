@@ -27,6 +27,7 @@ Command | Default Value | Note
 | - | :-: | -
 `sm_bwr3_robot_spawn_time_min` | 12 | Minimum respawn time for robot players.
 `sm_bwr3_robot_spawn_time_max` | 12 | Maximum respawn time for robot players.
+`sm_bwr3_robot_taunt_mode` | 0 | How taunting is handled for robot players.<br>0 = None<br>1 = _Unused_<br>2 = Strictly behavioral for upgrading the bomb<br>3 = Strictly behavioral for all forms of taunting
 `sm_bwr3_bomb_upgrade_mode` | 2 | Bomb upgrade mode.<br>0 = Disabled<br>1 = Manual<br>2 = Automatic
 `sm_bwr3_cosmetic_mode` | 0 | Robot cosmetic mode.<br>0 = No cosmetics<br>1 = Always allow cosmetics
 `sm_bwr3_max_invaders` | 4 | Maximum amount of robot players allowed.
