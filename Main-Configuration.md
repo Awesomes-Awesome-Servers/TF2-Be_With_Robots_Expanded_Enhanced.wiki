@@ -1,0 +1,29 @@
+# Cooldown System
+The plugin features a cooldown system with various properties that can be modified by creating a section `CooldownSystem`. The mode of the cooldown can be changed using the console variable `sm_bwr3_invader_cooldown_mode`. The key names are as follows:
+- `default_duration`
+  - The time given for Basic Mode.
+## Dynamic Performance Mode
+These properties are only used when using Dynamic Performance Mode. It is its own section named `DynamicPerformanceMode` with the following key names:
+- `kd_seconds_multiplicand`
+  - The amount of seconds to add based on the player's KD if he suffered more than zero deaths.
+- `seconds_per_kill`
+  - The amount of seconds to add for each of the player's kills if he has zero or less deaths.
+- `seconds_per_capture_flag`
+  - The amount of seconds to add for each flag the player captured.
+- `damage_for_one_second`
+  - The amount of damage done by the player required to add one second.
+- `damage_for_one_second_multiplier`
+  - The multiplier for each second added from `damage_for_one_second`.
+- `healing_for_one_second`
+  - The amount of healing done by the player required to add one second.
+- `healing_for_one_second_multiplier`
+  - The multiplier for each second added from `healing_for_one_second`.
+### Bomb Capture Rush
+The key names:
+- `watch_max_seconds`
+  - How many seconds into the round to watch for fast bomb deployment.
+- `cooldown_max_minutes`
+  - How many minutes at most can be added for deploying the bomb too fast.
+
+###### Notes
+The main configuration file is not necessary, but without it there are no ways to modify the properties.
