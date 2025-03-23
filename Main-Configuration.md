@@ -1,5 +1,5 @@
 # Cooldown System
-The plugin features a cooldown system with various properties that can be modified by creating a section `CooldownSystem`. The mode of the cooldown can be changed using the console variable `sm_bwr3_invader_cooldown_mode`. The key names are as follows:
+The plugin features a cooldown system with various properties that can be modified by creating a section `CooldownSystem`. The key names are as follows:
 - `default_duration`
   - The time given for Basic Mode.
 ## Dynamic Performance Mode
@@ -24,6 +24,8 @@ The key names:
   - How many seconds into the round to watch for fast bomb deployment.
 - `cooldown_max_minutes`
   - How many minutes at most can be added for deploying the bomb too fast.
+## Notes
+- The mode of the Cooldown System can be changed with the console variable [`sm_bwr3_invader_cooldown_mode`](https://github.com/OfficerSpy/TF2-Be-With-Robots-Expanded-Enhanced/wiki/Console-Commands-and-Variables#console-variables).
 
-###### Notes
-The main configuration file is not necessary, but without it there are no ways to modify the properties.
+# Notes
+- The main configuration file is not necessary, but without it there are no ways to modify the properties.
