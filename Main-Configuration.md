@@ -24,8 +24,29 @@ The key names:
   - How many seconds into the round to watch for fast bomb deployment.
 - `cooldown_max_minutes`
   - How many minutes at most can be added for deploying the bomb too fast.
+```
+	"CooldownSystem"
+	{
+		"default_duration"	"379"
+		
+		"DynamicPerformanceMode"
+		{
+			"BombCaptureRush"
+			{
+				"watch_max_seconds"	"209"
+				"cooldown_max_minutes"	"64"
+			}
+			"kd_seconds_multiplicand"	"425"
+			"seconds_per_kill"	"68"
+			"seconds_per_capture_flag"	"187"
+			"damage_for_one_second"	"3044"
+			"damage_for_one_second_multiplier"	"10"
+			"healing_for_one_second"	"1351"
+			"healing_for_one_second_multiplier"	"1"
+		}
+	}
+```
 ## Notes
 - The mode of the Cooldown System can be changed with the console variable [`sm_bwr3_invader_cooldown_mode`](https://github.com/OfficerSpy/TF2-Be-With-Robots-Expanded-Enhanced/wiki/Console-Commands-and-Variables#console-variables).
-
 # Notes
 - The main configuration file is not necessary, but without it there are no ways to modify the properties.
