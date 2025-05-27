@@ -41,6 +41,7 @@ Command | Default Value | Note
 `sm_bwr3_drop_credits` | 1 | How robot players drop credits.<br>0 = Don't drop credits<br>1 = Drop credits akin to mission bots<br>2 = Drop distributed credits
 `sm_bwr3_invader_cooldown_mode` | 2 | The mode the cooldown system uses.<br>0 = Disabled<br>1 = Standard<br>2 = Dynamic Peformance
 `sm_bwr3_flag_max_hold_time` | 30.0 | Maximum time (in seconds) a robot player can hold the flag in spawn before action is taken.
+`sm_bwr3_flag_idle_deal_method` | 1 | How to deal with idle bomb carriers.<br>0 = Disabled<br>1 = Make player drop flag or suicide<br>2 = Make player leave spawn
 `sm_bwr3_robot_template_file` | robot_standard.cfg | Standard robot template file.
 `sm_bwr3_robot_giant_template_file` | robot_giant.cfg | Giant robot template file.
 `sm_bwr3_robot_gatebot_template_file` | robot_gatebot.cfg | Gatebot robot template file.
