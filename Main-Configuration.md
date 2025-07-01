@@ -6,7 +6,7 @@ The plugin features a cooldown system with various properties that can be modifi
 These properties are only used when using Dynamic Performance Mode. It is its own section named `DynamicPerformanceMode` with the following key names:
 - `kd_seconds_multiplicand`
   - The amount of seconds to add based on the player's KD if he suffered more than zero deaths.
-- `seconds_per_kill`
+- `seconds_per_kill_no_death`
   - The amount of seconds to add for each of the player's kills if he has zero or less deaths.
 - `seconds_per_capture_flag`
   - The amount of seconds to add for each flag the player captured.
@@ -18,6 +18,8 @@ These properties are only used when using Dynamic Performance Mode. It is its ow
   - The amount of healing done by the player required to add one second.
 - `healing_for_one_second_multiplier`
   - The multiplier for each second added from `healing_for_one_second`.
+- `points_captured_sec`
+  - The amount of seconds to add based on the amount of control points the player captured. Only a percentage of this amount is applied based on how many of the map's active control points the player captured.
 ### Bomb Capture Rush
 The key names:
 - `watch_max_seconds`
@@ -37,12 +39,13 @@ The key names:
 				"cooldown_max_minutes"	"64"
 			}
 			"kd_seconds_multiplicand"	"425"
-			"seconds_per_kill"	"68"
+			"seconds_per_kill_no_death"	"68"
 			"seconds_per_capture_flag"	"187"
 			"damage_for_one_second"	"3044"
 			"damage_for_one_second_multiplier"	"10"
 			"healing_for_one_second"	"1351"
 			"healing_for_one_second_multiplier"	"1"
+			"points_captured_sec"	"107"
 		}
 	}
 ```
