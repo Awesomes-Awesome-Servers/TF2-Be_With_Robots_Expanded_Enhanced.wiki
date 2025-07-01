@@ -1,7 +1,7 @@
 # Cooldown System
 The plugin features a cooldown system with various properties that can be modified by creating a section `CooldownSystem`. The key names are as follows:
-- `default_duration`
-  - The time given for Basic Mode.
+- `base_duration`
+  - The time given for Basic Mode. In all other modes beyond, this is used as an initial value.
 ## Dynamic Performance Mode
 These properties are only used when using Dynamic Performance Mode. It is its own section named `DynamicPerformanceMode` with the following key names:
 - `kd_seconds_multiplicand`
@@ -29,7 +29,7 @@ The key names:
 ```
 	"CooldownSystem"
 	{
-		"default_duration"	"379"
+		"base_duration"	"379"
 		
 		"DynamicPerformanceMode"
 		{
