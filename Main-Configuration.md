@@ -20,6 +20,10 @@ These properties are only used when using Dynamic Performance Mode. It is its ow
   - The multiplier for each second added from `healing_for_one_second`.
 - `points_captured_sec`
   - The amount of seconds to add based on the amount of control points the player captured. Only a percentage of this amount is applied based on how many of the map's active control points the player captured.
+- `invulnerable_deploy_sec`
+  - The amount of seconds to add for if the player deployed the bomb while invulnerable.
+- `seconds_per_successive_round_played`
+  - The amount of seconds to add for each time the player won on Blue team consecutively.
 ### Bomb Capture Rush
 The key names:
 - `watch_max_seconds`
@@ -46,6 +50,8 @@ The key names:
 			"healing_for_one_second"	"1351"
 			"healing_for_one_second_multiplier"	"1"
 			"points_captured_sec"	"107"
+   			"invulnerable_deploy_sec"	"4042"
+   			"seconds_per_successive_round_played"	"1012"
 		}
 	}
 ```
