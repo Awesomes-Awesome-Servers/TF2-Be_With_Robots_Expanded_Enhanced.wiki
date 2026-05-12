@@ -1,3 +1,5 @@
+- `custom_viewmodel_set`
+  - Enable custom viewmodels or not. Remember that players will have the option as to whether they want this enabled on their side or not.
 # Cooldown System
 The plugin features a cooldown system with various properties that can be modified by creating a section `CooldownSystem`. The key names are as follows:
 - `base_duration`
