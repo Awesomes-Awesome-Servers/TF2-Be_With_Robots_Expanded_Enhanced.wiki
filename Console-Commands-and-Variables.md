@@ -57,4 +57,3 @@ Command | Default Value | Note
 `sm_bwr3_engineer_teleport_method` | 0 | How robot engineer is allowed to teleport.<br>0 = Default teleporting<br>1 = Display menu with options
 `sm_bwr3_spy_teleport_method` | 0 | How robot spy is allowed to teleport.<br>0 = Default teleporting<br>1 = Display menu with options
 `sm_bwr3_robot_teleporter_mode` | 1 | How robot teleporters function.<br>0 = Use most recently used<br>1 = Use random teleporter (akin to the game's actual populator spawning)<br>2 = Use teleporter closest to random flag<br>3 = Use teleporter closest to flag closest to capture zone
-`sm_bwr3_robot_custom_viewmodels` | 0 | Robot players use custom viewmodels. Changing this to a valid setting will precache its models and add all its assets to the downloads table.
