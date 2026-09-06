@@ -51,6 +51,7 @@ Command | Default Value | Note
 `sm_bwr3_robot_giant_chance` | 10 | Chance that the robot player can spawn as a giant robot.
 `sm_bwr3_robot_boss_chance` | 1 | Chance that the robot player can spawn as a boss robot.
 `sm_bwr3_robot_gatebot_chance` | 25 | Chance that the robot player can spawn as a gatebot robot.
+`sm_bwr3_robot_own_loadout_chance` | 25 | Chance that the robot player can spawn as a your own loadout robot.
 `sm_bwr3_robot_menu_allowed` | 0 | Allow robot players to use the robot menu.
 `sm_bwr3_robot_menu_cooldown` | 30.0 | Base cooldown before the robot player can use the robot menu again after selecting a standard robot template. Set to -1 to disable the cooldown entirely.
 `sm_bwr3_robot_menu_giant_cooldown` | 60.0 | Base cooldown before the robot player can use the robot menu again after selecting a giant robot template. Set to -1 to disable the cooldown entirely.
