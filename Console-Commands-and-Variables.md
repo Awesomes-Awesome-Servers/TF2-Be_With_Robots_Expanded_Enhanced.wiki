@@ -49,7 +49,6 @@ Command | Default Value | Note
 `sm_bwr3_robot_sentrybuster_template_file` | robot_sentrybuster.cfg | Sentry Buster robot template file.
 `sm_bwr3_robot_boss_template_file` | robot_boss.cfg | Boss robot template file.
 `sm_bwr3_robot_giant_chance` | 10 | Chance that the robot player can spawn as a giant robot.
-`sm_bwr3_robot_boss_chance` | 1 | Chance that the robot player can spawn as a boss robot.
 `sm_bwr3_robot_gatebot_chance` | 25 | Chance that the robot player can spawn as a gatebot robot.
 `sm_bwr3_robot_own_loadout_chance` | 25 | Chance that the robot player can spawn as a your own loadout robot.
 `sm_bwr3_robot_menu_allowed` | 0 | Allow robot players to use the robot menu.
