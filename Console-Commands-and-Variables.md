@@ -13,14 +13,14 @@ Command | Note
 # Admin Commands
 Command | Note
 | - | -
-`sm_bwr3_berobot` | Turn the target robot player(s) into a specified template by type and ID.
-`sm_bwr3_robots` | List all currently parsed robots under a specified type into console.
-`sm_bwr3_setcooldown` | Set the ban time of playing as a robot to this specified amount.
-`sm_bwr3_viewcooldowns` | View the currently stored ban time data.
-`sm_bwr3_debug_waveicons` | List all currently stored wave icons read from the wavebar.
-`sm_bwr3_debug_playerstats` | Output the tracked statistics of a specified player.
-`sm_bwr3_debug_sentrybuster` | Show Sentry Buster spawning eligibility.
-`sm_bwr3_debug_wavedata` | Show internal data about the current wave.
+`sm_bwree_berobot` | Turn the target robot player(s) into a specified template by type and ID.
+`sm_bwree_robots` | List all currently parsed robots under a specified type into console.
+`sm_bwree_setcooldown` | Set the ban time of playing as a robot to this specified amount.
+`sm_bwree_viewcooldowns` | View the currently stored ban time data.
+`sm_bwree_debug_waveicons` | List all currently stored wave icons read from the wavebar.
+`sm_bwree_debug_playerstats` | Output the tracked statistics of a specified player.
+`sm_bwree_debug_sentrybuster` | Show Sentry Buster spawning eligibility.
+`sm_bwree_debug_wavedata` | Show internal data about the current wave.
 
 # Console Variables
 Command | Default Value | Note
