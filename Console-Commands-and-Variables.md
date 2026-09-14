@@ -21,6 +21,8 @@ Command | Note
 `sm_bwree_debug_playerstats` | Output the tracked statistics of a specified player.
 `sm_bwree_debug_sentrybuster` | Show Sentry Buster spawning eligibility.
 `sm_bwree_debug_wavedata` | Show internal data about the current wave.
+`sm_bwree_debug_damagers` | Show who damaged us within the past 60 seconds.
+`sm_bwree_debug_pushers` | Show who pushed us in the last 60 seconds.
 
 # Console Variables
 Command | Default Value | Note
