@@ -26,6 +26,14 @@ These properties are only used when using Dynamic Performance Mode. It is its ow
   - The amount of seconds to add for if the player deployed the bomb while invulnerable.
 - `seconds_per_successive_round_played`
   - The amount of seconds to add for each time the player won on Blue team consecutively.
+### Aggression
+The key names:
+- `aggro_add_per_kill`
+  - Amount of aggression points to add per kill, scaled by the player's damage meter.
+- `aggro_for_one_second`
+  - How many aggression points is needed to make up one second. Unlike other similar settings documented here, this one scales with the final value, and is not held by a threshold to meet.
+- `aggro_for_one_second_multiplier`
+  - How much to multiply the seconds by.
 ### Bomb Capture Rush
 The key names:
 - `watch_max_seconds`
@@ -39,6 +47,12 @@ The key names:
 		
 		"DynamicPerformanceMode"
 		{
+			"Aggression"
+			{
+				"aggro_add_per_kill"	"41"
+				"aggro_for_one_second"	"7"
+				"aggro_for_one_second_multiplier"	"1.2"
+			}
 			"BombCaptureRush"
 			{
 				"watch_max_seconds"	"209"
