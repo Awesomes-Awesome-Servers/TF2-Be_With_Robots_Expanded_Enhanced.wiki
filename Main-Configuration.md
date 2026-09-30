@@ -71,7 +71,8 @@ The key names:
 		}
 	}
 ```
-## Notes
-- The mode of the Cooldown System can be changed with the console variable [`sm_bwree_invader_cooldown_mode`](https://github.com/OfficerSpy/TF2-Be-With-Robots-Expanded-Enhanced/wiki/Console-Commands-and-Variables#console-variables).
-# Notes
-- The main configuration file is not necessary, but without it there are no ways to modify the properties.
+> [!NOTE]
+> The mode of the Cooldown System can be changed with the console variable [`sm_bwree_invader_cooldown_mode`](https://github.com/OfficerSpy/TF2-Be-With-Robots-Expanded-Enhanced/wiki/Console-Commands-and-Variables#console-variables).
+
+> [!IMPORTANT]
+> The main configuration file is not necessary, but without it there are no ways to modify the properties.
