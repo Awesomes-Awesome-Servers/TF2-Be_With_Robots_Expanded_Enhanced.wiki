@@ -29,7 +29,7 @@ These properties are only used when using Dynamic Performance Mode. It is its ow
 ### Aggression
 The key names:
 - `aggro_add_per_kill`
-  - Amount of aggression points to add per kill, scaled by the player's damage meter.
+  - Amount of aggression points to add per kill.
 - `aggro_for_one_second`
   - How many aggression points is needed to make up one second. Unlike other similar settings documented here, this one scales with the final value, and is not held by a threshold to meet.
 - `aggro_for_one_second_multiplier`
