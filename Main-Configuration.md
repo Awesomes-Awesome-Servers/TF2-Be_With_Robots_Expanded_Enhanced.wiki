@@ -37,7 +37,7 @@ The key names:
 - `aggro_add_per_kill`
   - Amount of aggression points to add per kill.
 - `aggro_damage_scale`
-  ` How much of the player's damage gets added to their aggression meter.
+  - How much of the player's damage gets added to their aggression meter.
 ### Bomb Capture Rush
 The key names:
 - `watch_max_seconds`
