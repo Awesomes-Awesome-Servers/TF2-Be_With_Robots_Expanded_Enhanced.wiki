@@ -28,12 +28,16 @@ These properties are only used when using Dynamic Performance Mode. It is its ow
   - The amount of seconds to add for each time the player won on Blue team consecutively.
 ### Aggression
 The key names:
-- `aggro_add_per_kill`
-  - Amount of aggression points to add per kill.
+- `aggro_quit_scale`
+  - How much of the player's aggression points are factored into the cooldown when changing teams.
 - `aggro_for_one_second`
   - How many aggression points is needed to make up one second. Unlike other similar settings documented here, this one scales with the final value, and is not held by a threshold to meet.
 - `aggro_for_one_second_multiplier`
   - How much to multiply the seconds by.
+- `aggro_add_per_kill`
+  - Amount of aggression points to add per kill.
+- `aggro_damage_scale`
+  ` How much of the player's damage gets added to their aggression meter.
 ### Bomb Capture Rush
 The key names:
 - `watch_max_seconds`
@@ -49,9 +53,11 @@ The key names:
 		{
 			"Aggression"
 			{
-				"aggro_add_per_kill"	"41"
+				"aggro_quit_scale"	"0.07"
 				"aggro_for_one_second"	"7"
 				"aggro_for_one_second_multiplier"	"1.2"
+				"aggro_add_per_kill"	"41"
+				"aggro_damage_scale"	"0.82"
 			}
 			"BombCaptureRush"
 			{
