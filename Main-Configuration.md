@@ -6,10 +6,12 @@ The plugin features a cooldown system with various properties that can be modifi
   - The time given for Basic Mode. In all other modes beyond, this is used as an initial value.
 ## Dynamic Performance Mode
 These properties are only used when using Dynamic Performance Mode. It is its own section named `DynamicPerformanceMode` with the following key names:
-- `kd_seconds_multiplicand`
-  - The amount of seconds to add based on the player's KD if he suffered more than zero deaths.
-- `seconds_per_kill_no_death`
-  - The amount of seconds to add for each of the player's kills if he has zero or less deaths.
+- `killing_full_seconds`
+  - How many seconds to add when the whole quotas fraction is met.
+- `killing_quota_kills`
+  - How many kills are considered too many kills in a round relative to a given round time length.
+- `killing_quota_time`
+  - Given a quota of kills, how much time (in seconds) relative to the kills.
 - `seconds_per_capture_flag`
   - The amount of seconds to add for each flag the player captured.
 - `damage_for_one_second`
@@ -64,8 +66,9 @@ The key names:
 				"watch_max_seconds"	"209"
 				"cooldown_max_minutes"	"64"
 			}
-			"kd_seconds_multiplicand"	"425"
-			"seconds_per_kill_no_death"	"68"
+			"killing_full_seconds"	"4870"
+			"killing_quota_kills"	"113"
+			"killing_quota_time"	"362"
 			"seconds_per_capture_flag"	"187"
 			"damage_for_one_second"	"3044"
 			"damage_for_one_second_multiplier"	"10"
