@@ -9,9 +9,9 @@ These properties are only used when using Dynamic Performance Mode. It is its ow
 - `killing_full_seconds`
   - How many seconds to add when the whole quotas fraction is met.
 - `killing_quota_kills`
-  - How many kills are considered too many kills in a round relative to a given round time length.
+  - How many kills are considered too many kills in a round relative to the given round time length quota.
 - `killing_quota_time`
-  - Given a quota of kills, how much time (in seconds) relative to the kills.
+  - How much time (in seconds) is considered too quick relative to the given quota of kills.
 - `seconds_per_capture_flag`
   - The amount of seconds to add for each flag the player captured.
 - `damage_for_one_second`
