@@ -13,11 +13,11 @@ These properties are only used when using Dynamic Performance Mode. It is its ow
 - `seconds_per_capture_flag`
   - The amount of seconds to add for each flag the player captured.
 - `damage_for_one_second`
-  - The amount of damage done by the player required to add one second.
+  - The amount of damage done by the player worth one second.
 - `damage_for_one_second_multiplier`
   - The multiplier for each second added from `damage_for_one_second`.
 - `healing_for_one_second`
-  - The amount of healing done by the player required to add one second.
+  - The amount of healing done by the player worth one second.
 - `healing_for_one_second_multiplier`
   - The multiplier for each second added from `healing_for_one_second`.
 - `points_captured_sec`
@@ -31,7 +31,7 @@ The key names:
 - `aggro_quit_scale`
   - How much of the player's aggression points are factored into the cooldown when changing teams.
 - `aggro_for_one_second`
-  - How many aggression points is needed to make up one second. Unlike other similar settings documented here, this one scales with the final value, and is not held by a threshold to meet.
+  - How many aggression points is worth one second.
 - `aggro_for_one_second_multiplier`
   - How much to multiply the seconds by.
 - `aggro_add_per_kill`
